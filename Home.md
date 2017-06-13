@@ -1,0 +1,1 @@
+这是一个简单requirejs和seajs演示
